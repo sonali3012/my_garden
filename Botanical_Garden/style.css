@@ -1,0 +1,375 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body */
+body {
+    background: #f0f9f4; /* soft pastel green */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 50px 20px 30px 20px;
+    background: linear-gradient(135deg, #d1f7e2, #b0e5d3);
+}
+
+/* Container to center the nav bar */
+.nav-container {
+    display: flex;
+    justify-content: center;  /* centers horizontally */
+    margin-bottom: 30px;      /* space below nav */
+}
+
+/* Cute Navigation Bar */
+.cute-nav {
+    background: linear-gradient(135deg, #d1f7e2, #b0e5d3);
+    padding: 12px 30px;
+    text-align: center;
+    border-radius: 50px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.cute-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.cute-nav li a {
+    text-decoration: none;
+    font-family: 'Cursive', sans-serif;
+    font-size: 1.2rem;
+    color: #3a7d44;
+    padding: 8px 20px;
+    border-radius: 50px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.cute-nav li a:hover {
+    background: #7ed6a3;
+    color: #fff;
+}
+
+/* Home Page Intro */
+.home-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 40px auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #3a7d44;
+    padding: 0 20px;
+}
+
+.home-intro p {
+    background: linear-gradient(to right, #e0f7ef, #f0faf6);
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* Page Intro Paragraph */
+.page-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 20px auto 40px auto;  /* top/bottom spacing */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #3a7d44;
+    padding: 20px;
+    background: linear-gradient(to right, #e0f7ef, #f0faf6);
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+
+header h1 {
+    font-family: 'Cursive', sans-serif;
+    font-size: 3rem;
+    color: #3a7d44;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #4f8a5d;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.hero-image {
+    width: 90%;
+    max-width: 1000px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    animation: float 6s ease-in-out infinite;
+}
+
+/* Floating animation for hero image */
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+/* Featured Section */
+.featured {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 50px 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    width: 250px;
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    color: #3a7d44;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #5a9b6f;
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 50px;
+    background: #7ed6a3;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #5aa878;
+}
+
+/* Gallery Section */
+.gallery {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.gallery h2 {
+    font-family: 'Cursive', sans-serif;
+    color: #3a7d44;
+    margin-bottom: 30px;
+}
+
+.gallery-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.gallery-grid img {
+    width: 250px; /* slightly wider images */
+    max-width: 90%; /* responsive on smaller screens */
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* Description Section */
+.description {
+    padding: 30px 20px; /* space around text */
+    max-width: 1000px;  /* limit width for readability */
+    margin: 0 auto;     /* center horizontally */
+}
+
+.desc-card {
+    background: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.desc-card h3 {
+    color: #3a7d44;
+    margin-bottom: 10px;
+}
+
+.desc-card p {
+    color: #5a9b6f;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    background: linear-gradient(135deg, #d1f7e2, #b0e5d3);
+    color: #3a7d44;
+    font-size: 0.9rem;
+}
+
+/* GIFs */
+.garden-gif {
+    width: 500px;       /* adjust size */
+    max-width: 90%;     /* responsive */
+    border-radius: 15px; /* optional rounded corners */
+    display: block;
+    margin: 20px auto;  /* center it */
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1); /* soft shadow for cute effect */
+}
+
+/* Responsive */
+@media(max-width: 800px) {
+    .featured {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .gallery-grid {
+        gap: 15px;
+    }
+
+    .gallery-grid img {
+        width: 80%;
+    }
+
+    .garden-gif {
+        width: 80%;
+    }
+}
+
+/* Flower Guide Section */
+.flower-guide {
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.flower-guide h2 {
+    font-family: 'Cursive', sans-serif;
+    font-size: 2.5rem;
+    color: #3a7d44;
+    margin-bottom: 40px;
+}
+
+.guide-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.guide-card {
+    background: #ffffff;
+    width: 280px;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: transform .3s;
+}
+
+.guide-card:hover {
+    transform: translateY(-8px);
+}
+
+.guide-card img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.guide-card h3 {
+    color: #3a7d44;
+    margin-bottom: 10px;
+}
+
+.guide-card p {
+    color: #5a9b6f;
+}
+
+/* Tree Guide Section */
+.tree-guide {
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.tree-guide h2 {
+    font-family: 'Cursive', sans-serif;
+    font-size: 2.5rem;
+    color: #3a7d44;
+    margin-bottom: 40px;
+}
+
+.tree-guide .guide-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.tree-guide .guide-card {
+    background: #ffffff;
+    width: 280px;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: transform .3s;
+}
+
+.tree-guide .guide-card:hover {
+    transform: translateY(-8px);
+}
+
+.tree-guide .guide-card img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.tree-guide .guide-card h3 {
+    color: #3a7d44;
+    margin-bottom: 10px;
+}
+
+.tree-guide .guide-card p {
+    color: #5a9b6f;
+}
